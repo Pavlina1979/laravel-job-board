@@ -1,0 +1,1 @@
+<button {{ $attributes->class(['rounded-md border border-slate-600 px-2 py-1 hover:bg-slate-200']) }}>{{ $slot }}</button>
